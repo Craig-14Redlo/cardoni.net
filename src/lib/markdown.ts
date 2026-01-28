@@ -36,7 +36,7 @@ const normalizeDate = (dateString: string | undefined): string => {
     
     // Return ISO string format
     return date.toISOString();
-  } catch (_) {
+  } catch {
     // If there's an error, return current date
     return new Date().toISOString();
   }
