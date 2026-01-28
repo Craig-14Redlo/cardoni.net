@@ -14,11 +14,11 @@ const formatDate = (dateString: string) => {
   try {
     // Try to parse as ISO date first
     return format(parseISO(dateString), 'MMMM d, yyyy');
-  } catch (_) {
+  } catch {
     try {
       // If that fails, try with regular Date constructor
       return format(new Date(dateString), 'MMMM d, yyyy');
-    } catch (_) {
+    } catch {
       // If all parsing fails, return the original string
       return dateString;
     }
